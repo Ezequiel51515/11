@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iniciar Sesión — TERRA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles-limpio.css" />
+</head>
+<body class="login-body">
+  <div class="login-shell gs-login-shell">
+    <!-- Columna visual izquierda -->
+    <div class="login-visual gs-login-left">
+      <div>
+        <a href="index.html" class="back-link">← Volver al inicio</a>
+      </div>
+
+      <div class="login-brand-block">
+        <a href="index.html" class="logo footer-logo"><span>◈</span> TERRA</a>
+        <h2>Control botánico y legal en un solo lugar.</h2>
+        <p>Accedé al padrón de socios, vencimientos de REPROCANN, stock por lote y entregas mensuales de tu ONG.</p>
+      </div>
+
+      <div class="login-collage">
+        <div class="collage-card collage-left">
+          <div class="collage-badge mono">Cosecha #042 · Curado</div>
+        </div>
+        <div class="collage-card collage-right">
+          <div class="collage-badge collage-badge-top mono">REPROCANN ✓</div>
+          <div class="collage-badge collage-badge-bottom mono">Trazabilidad 24/7</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel de acceso derecho -->
+    <div class="login-panel gs-login-right">
+      <div class="login-header">
+        <span class="badge badge-green no-margin">Acceso ONG</span>
+        <span class="login-tag mono">AES-256</span>
+      </div>
+
+      <div class="login-form-wrap">
+        <h1>Iniciar sesión</h1>
+        <p class="login-sub">Ingresá con las credenciales de tu asociación.</p>
+
+        <form id="loginForm" class="login-form" novalidate>
+          <div class="field">
+            <label for="email">Correo institucional</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="administracion@ongterra.org"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="password">Contraseña</label>
+            <div class="password-wrap">
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="••••••••••••"
+                autocomplete="current-password"
+                required
+              />
+              <button type="button" id="togglePass" class="toggle-pass">Mostrar</button>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label class="checkbox-label">
+              <input type="checkbox" id="remember" name="remember" />
+              <span>Recordar sesión en este equipo</span>
+            </label>
+            <a href="#contacto" class="link-accent">¿Olvidaste tu clave?</a>
+          </div>
+
+          <button type="submit" class="btn-primary login-submit">Entrar al panel →</button>
+
+          <div class="divider"><span>O BIEN</span></div>
+
+          <a href="index.html#contacto" class="btn-secondary login-alt">Solicitar acceso para mi ONG</a>
+        </form>
+      </div>
+
+      <div class="login-footer-note">
+        <span>¿Necesitás dar de alta un operador o revisar permisos? Contactá a soporte.</span>
+        <span class="security-note mono">TERRA · Cumplimiento REPROCANN &amp; Privacidad Médica</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="app-limpio.js"></script>
+</body>
+</html>
